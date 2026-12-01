@@ -1,3 +1,10 @@
+## 2026-12-01　构建引擎收敛、EPUB 图片位图化、部分导语统一
+
+- **构建收敛**：`build_book.py / build_epub.py / build_markdown.py` 从 800—1070 行的独立副本改为三行薄壳，引擎只有一份（`_series/tools/bookkit/{book,epub,markdown}.py`）；本仓只保留 `build_config.py`（FRONT/BACK 清单 + 五个特性开关）。改版式请改 bookkit，不要再改本仓脚本。
+- **EPUB 图片**：读者端（Kindle／多看／部分 Kobo）不渲染 `<img src="*.svg">`，电子书此前实际是“无图”。现在打包前把每张 SVG 位图化为 2 倍 PNG（pymupdf；它不吃的 SVG 走“内联 → Chrome 一页 PDF → 位图”）。PDF/HTML 仍用矢量 SVG。
+- **部分导语统一**：五步骨架（上一部分的硬结论 → 未答问题 → 本部分的章序 → 到末拿到什么 → 让出什么），补上缺失的过渡句；最薄的部分补了实质段落。
+- 页数与章书签已复核；`release/` 已重建。
+
 ## 2026-12-01　目录回落到正文
 
 - `parts.json` 第 15 章节表 20 → 3、第 16 章 12 → 1：此前 HTML 目录与 EPUB 导航列出正文里不存在的 32 个节（第 15 章 20 条、第 16 章 12 条），页码挤在 126—128 三页里。
