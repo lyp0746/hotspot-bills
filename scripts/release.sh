@@ -21,8 +21,8 @@ copy output/book.html         "$REL/$BASE.html"
 copy output/book-ereader.html "$REL/$BASE-ereader.html"
 copy output/markdown/book.md  "$REL/$BASE.md"
 copy assets/svg/cover.svg     "$REL/cover.svg"
-copy assets/hotspot-bills-explorer.html  "$REL/hotspot-bills-explorer.html"
-copy assets/hotspot-bills-reader.html    "$REL/hotspot-bills-reader.html"
+# 旧页已停用（三合一）：copy assets/hotspot-bills-explorer.html  "$REL/hotspot-bills-explorer.html"
+# 旧页已停用（三合一）：copy assets/hotspot-bills-reader.html    "$REL/hotspot-bills-reader.html"
 
 if [ -d output/markdown ]; then
   mkdir -p "$REL/$BASE-markdown"; cp -r output/markdown/. "$REL/$BASE-markdown/"
