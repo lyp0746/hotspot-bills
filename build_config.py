@@ -12,7 +12,7 @@ FRONT = [
 BACK = [
     ('后记\u3000写在下一次热搜之前', 'back_afterword.html', 'apxa'),
     ('数据、许可与如何引用', 'back_data.html', 'apxd'),
-    ('本系列（九本书）', 'back_series.html', 'apxs'),
+    ('本系列', 'back_series.html', 'apxs'),
     ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
     ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
